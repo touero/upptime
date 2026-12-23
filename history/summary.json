@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 188,
-    "timeDay": 285,
-    "timeWeek": 301,
-    "timeMonth": 212,
+    "timeDay": 131,
+    "timeWeek": 290,
+    "timeMonth": 206,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-04-17": 37
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
-    "time": 182,
-    "timeDay": 171,
-    "timeWeek": 166,
-    "timeMonth": 186,
-    "timeYear": 182,
+    "time": 181,
+    "timeDay": 65,
+    "timeWeek": 143,
+    "timeMonth": 181,
+    "timeYear": 181,
     "dailyMinutesDown": {
       "2026-04-17": 37,
       "2026-04-21": 84,
@@ -53,11 +53,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 420,
-    "timeDay": 284,
-    "timeWeek": 1469,
-    "timeMonth": 580,
-    "timeYear": 420,
+    "time": 419,
+    "timeDay": 178,
+    "timeWeek": 1447,
+    "timeMonth": 582,
+    "timeYear": 419,
     "dailyMinutesDown": {
       "2026-04-17": 40,
       "2026-04-30": 85
@@ -74,11 +74,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 384,
-    "timeDay": 351,
-    "timeWeek": 195,
-    "timeMonth": 240,
-    "timeYear": 384,
+    "time": 383,
+    "timeDay": 165,
+    "timeWeek": 187,
+    "timeMonth": 238,
+    "timeYear": 383,
     "dailyMinutesDown": {
       "2026-04-17": 48,
       "2026-04-20": 40
@@ -96,9 +96,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 540,
-    "timeDay": 848,
-    "timeWeek": 461,
-    "timeMonth": 545,
+    "timeDay": 555,
+    "timeWeek": 514,
+    "timeMonth": 560,
     "timeYear": 540,
     "dailyMinutesDown": {
       "2026-06-13": 95
@@ -115,11 +115,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 502,
-    "timeDay": 838,
-    "timeWeek": 528,
-    "timeMonth": 518,
-    "timeYear": 502,
+    "time": 500,
+    "timeDay": 161,
+    "timeWeek": 533,
+    "timeMonth": 516,
+    "timeYear": 500,
     "dailyMinutesDown": {}
   }
 ]
